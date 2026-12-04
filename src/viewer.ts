@@ -317,7 +317,7 @@ JS9.globalOpts = {
     syncWCS: true,               // default value for using WCS to sync
     hiddenPluginDivs: [],        // which static plugin divs start hidden
     separate: {layout: "auto", leftMargin: 10, topMargin: 10}, // separate a display
-    imageTemplates: ".fits,.fts,.xisf,.png,.jpg,.jpeg,.fz,.ftz,.gz", // templates for local images
+    imageTemplates: ".fits,.fts,.xisf,.png,.jpg,.jpeg,.fz,.ftz,.gz,.Z", // templates for local images
     wcsUnits: {FK4:"sexagesimal", FK5:"sexagesimal", ICRS:"sexagesimal",
 	       galactic:"degrees", ecliptic:"degrees", linear:"degrees",
 	       physical:"pixels", image:"pixels"}, // def units for wcs sys

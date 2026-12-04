@@ -910,6 +910,7 @@ JS9.Menubar.createMenus = function(){
 				s = uim.id.replace(/\.png/i, ".fits")
 				          .replace(/\[.*\]/,"")
 				          .replace(/\.gz$/i, "")
+				          .replace(/\.Z$/, "")
 				          .replace(/\.bz2$/i, "")
 				          .replace(/\s+/g, "_");
 				if( key === "savefits" ){
@@ -935,6 +936,7 @@ JS9.Menubar.createMenus = function(){
 				s = uim.id.replace(/\.fit[s]?/i, ".png")
 				          .replace(/\[.*\]/,"")
 				          .replace(/\.gz$/i, "")
+				          .replace(/\.Z$/, "")
 				          .replace(/\.bz2$/i, "")
 				          .replace(/\s+/g, "_");
 				uim.savePNG(s);
@@ -945,6 +947,7 @@ JS9.Menubar.createMenus = function(){
 				s = uim.id.replace(/\.fit[s]?/i, ".jpeg")
 				          .replace(/\.png$/i, ".jpeg")
 				          .replace(/\.gz$/i, "")
+				          .replace(/\.Z$/, "")
 				          .replace(/\[.*\]/,"");
 				uim.saveJPEG(s);
 			    }
