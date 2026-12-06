@@ -11,6 +11,30 @@ Astrophysics | Harvard & Smithsonian.
 
 For this fork/migration, attribution is centralized here in `README.md` instead of being repeated in per-file headers.
 
+Where is it used?
+-----------------
+
+This fork, published as `@onekiloparsec/js9`, is the image display behind:
+
+- **[Astro-Frames](https://astro-frames.io)**: a FITS and XISF viewer and
+  header editor that runs in the browser, with nothing to install and the
+  files staying on your computer. It adds to JS9 raw colour frames
+  (debayered), XISF, star metrics (HFR, FWHM), region analysis, catalogue
+  overlays (Gaia, SIMBAD and others), archive images, reprojection by WCS,
+  RGB composites, export to TIFF and PDF, SAMP with TOPCAT, Aladin and DS9,
+  and a scripting API (`window.AstroFrames`). Its "Compare with JS9 & DS9"
+  panel sets it against JS9 and DS9, feature by feature.
+- **[Arcsecond.io](https://www.arcsecond.io)**: the data viewer for the
+  FITS files of datasets and observing nights, both in the cloud and in
+  local (self-hosted) installations.
+- **[Focale](https://focale.space)**: frames shown, and their headers read,
+  in the observing memory it builds across nights.
+
+All three follow this fork's releases: FITS and XISF are read by
+[`fixi-js`](https://github.com/onekiloparsec/fixi-js) (Rust compiled to
+WebAssembly, see below), the WCS covers every WCSLIB projection, and the
+library loads as an ES module.
+
 What does it do?
 ----------------
 
