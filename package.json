@@ -60,7 +60,7 @@
   "bugs": {
     "url": "https://github.com/onekiloparsec/js9/issues"
   },
-  "homepage": "https://js9.si.edu",
+  "homepage": "https://github.com/onekiloparsec/js9#readme",
   "dependencies": {
     "@onekiloparsec/fixi-js": "^0.26.0"
   },
