@@ -8,7 +8,7 @@ fork continues it as a library for web applications:
 
 - built with Vite, typed with TypeScript, loaded as an ES module;
 - browser only: no server helper, no CGI, no Node back end;
-- FITS **and XISF** read by [`fixi-js`](https://github.com/onekiloparsec/fixi-js),
+- FITS **and XISF** read by [`fixi-js`](https://github.com/4pi-tech/fixi-js),
   a Rust core compiled to WebAssembly that runs in a Web Worker, in place of
   CFITSIO;
 - raw colour frames debayered, RGB images shown as one colour image;
@@ -83,7 +83,7 @@ using the published package: a view that fits its parent, a toolbar, and a
 
 ### FITS and XISF through `fixi-js`
 
-The runtime reads files with `fixi-js` (`@onekiloparsec/fixi-js`, a
+The runtime reads files with `fixi-js` (`@4pi-tech/fixi-js`, a
 dependency of this package). The same core parses XISF (PixInsight): the
 adapter recognises the file from its first bytes, so `JS9.Load("foo.xisf")`
 works as for FITS. CFITSIO is not loaded.
@@ -155,7 +155,7 @@ Releases
 
 Versions 4.x are this fork's; each release commit says what changed
 (`git log`), and versions are tagged. Applications follow them through
-`@onekiloparsec/js9` and `@onekiloparsec/fixi-js`.
+`@onekiloparsec/js9` and `@4pi-tech/fixi-js`.
 
 License
 -------

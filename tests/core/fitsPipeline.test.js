@@ -11,8 +11,8 @@ import { createRequire } from "node:module";
 import { loadCoreBasicUtils } from "./loadCoreBasicUtils.js";
 
 const require = createRequire(import.meta.url);
-const Fixi = require("@onekiloparsec/fixi-js");
-const fixiDistDir = path.dirname(require.resolve("@onekiloparsec/fixi-js/dist/fixi.js"));
+const Fixi = require("@4pi-tech/fixi-js");
+const fixiDistDir = path.dirname(require.resolve("@4pi-tech/fixi-js/dist/fixi.js"));
 const fixturesDir = path.join(fixiDistDir, "..", "test", "data", "fits");
 // fixi-js is published with only `dist` + README in its files glob; the test
 // fixtures live in the source tree and are only present when fixi-js is

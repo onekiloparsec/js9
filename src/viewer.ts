@@ -164,8 +164,8 @@ JS9.globalOpts = {
     extlist: "EVENTS STDEVT",	// list of binary table extensions
     imopts: "IMOPTS",           // basename of FITS param containing json opts
     imcmap: "IMCMAP",           // basename of FITS param containing cmaps
-    fixiURL: "node_modules/@onekiloparsec/fixi-js/dist/fixi.js", // extracted FITS/XISF adapter runtime
-    fixiWasmURL: "node_modules/@onekiloparsec/fixi-js/dist/fixi_core.wasm", // Rust/WASM FITS core
+    fixiURL: "node_modules/@4pi-tech/fixi-js/dist/fixi.js", // extracted FITS/XISF adapter runtime
+    fixiWasmURL: "node_modules/@4pi-tech/fixi-js/dist/fixi_core.wasm", // Rust/WASM FITS core
     fitsAdapter: "fixi",        // FITS backend id to activate (e.g. fixi or registered custom adapter)
     fitsCompliance: "strict",   // fixi compliance mode: strict|compat
     debayer: "bilinear",        // raw colour (Bayer) frames: bilinear|superpixel|none

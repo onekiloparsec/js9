@@ -1,7 +1,7 @@
 # JS9 Migration Memory
 
 ## Project
-Astronomical FITS image viewer for the browser. Migrating from legacy ES5 global-namespace codebase to a Vite+TypeScript library. Low-level FITS I/O delegated to sibling package `@onekiloparsec/fixi-js` (file:../fixi-js).
+Astronomical FITS image viewer for the browser. Migrating from legacy ES5 global-namespace codebase to a Vite+TypeScript library. Low-level FITS I/O delegated to sibling package `@4pi-tech/fixi-js` (npmjs.com; file:../fixi-js for local work).
 
 ## Key Architecture
 - **Library entry**: `src/lib/index.ts` → exports `loadJS9Runtime()` and `getJS9()`

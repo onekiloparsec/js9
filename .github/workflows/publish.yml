@@ -26,8 +26,9 @@ jobs:
           scope: "@onekiloparsec"
 
       - name: Install Dependencies
-        # @onekiloparsec/fixi-js is restricted on GitHub Packages, so the
-        # install step needs the same auth token as the publish step.
+        # @onekiloparsec/js9-plugin-simbad is restricted on GitHub Packages,
+        # so the install step needs the same auth token as the publish step
+        # (@4pi-tech/fixi-js comes from npmjs.com and needs none).
         run: npm ci
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

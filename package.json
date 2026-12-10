@@ -62,7 +62,7 @@
   },
   "homepage": "https://github.com/onekiloparsec/js9#readme",
   "dependencies": {
-    "@onekiloparsec/fixi-js": "^0.26.0"
+    "@4pi-tech/fixi-js": "^0.26.0"
   },
   "devDependencies": {
     "@onekiloparsec/js9-plugin-simbad": "^0.1.0",
