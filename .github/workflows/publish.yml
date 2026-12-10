@@ -8,7 +8,9 @@ on:
 
 permissions:
   contents: read
-  packages: write
+  # npm trusted publishing: npm exchanges the workflow's OIDC token for a
+  # short-lived publish token. No NPM_TOKEN secret.
+  id-token: write
 
 jobs:
   publish:
@@ -22,16 +24,17 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: "24"
-          registry-url: https://npm.pkg.github.com
-          scope: "@onekiloparsec"
+          registry-url: https://registry.npmjs.org
+          scope: "@4pi-tech"
+
+      # Trusted publishing needs npm 11.5.1 or later.
+      - name: Update npm
+        run: npm install -g npm@latest
 
       - name: Install Dependencies
-        # @onekiloparsec/js9-plugin-simbad is restricted on GitHub Packages,
-        # so the install step needs the same auth token as the publish step
-        # (@4pi-tech/fixi-js comes from npmjs.com and needs none).
+        # Everything comes from npmjs.com, including @4pi-tech/fixi-js and
+        # @4pi-tech/js9-plugin-simbad: no token needed.
         run: npm ci
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build Library
         # Only the published `files` glob (dist/library) is needed to
@@ -47,5 +50,3 @@ jobs:
 
       - name: Publish Package
         run: npm publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

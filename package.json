@@ -1,5 +1,5 @@
 {
-  "name": "@onekiloparsec/js9",
+  "name": "@4pi-tech/js9",
   "version": "4.17.0",
   "description": "astronomical image display everywhere",
   "main": "dist/library/js9.umd.js",
@@ -19,8 +19,8 @@
     "MIGRATION.md"
   ],
   "publishConfig": {
-    "access": "restricted",
-    "registry": "https://npm.pkg.github.com"
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
   },
   "scripts": {
     "build:runtime:ts": "tsc -p tsconfig.runtime.json",
@@ -48,7 +48,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/onekiloparsec/js9.git"
+    "url": "git+https://github.com/4pi-tech/js9.git"
   },
   "keywords": [
     "astronomy",
@@ -58,14 +58,14 @@
   "author": "Eric Mandel <eric@cfa.harvard.edu> (https://js9.si.edu)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/onekiloparsec/js9/issues"
+    "url": "https://github.com/4pi-tech/js9/issues"
   },
-  "homepage": "https://github.com/onekiloparsec/js9#readme",
+  "homepage": "https://github.com/4pi-tech/js9#readme",
   "dependencies": {
     "@4pi-tech/fixi-js": "^0.26.0"
   },
   "devDependencies": {
-    "@onekiloparsec/js9-plugin-simbad": "^0.1.0",
+    "@4pi-tech/js9-plugin-simbad": "^0.1.0",
     "@types/node": "^25.3.0",
     "@vitejs/plugin-vue": "^6.0.1",
     "typescript": "^5.9.3",

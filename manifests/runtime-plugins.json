@@ -5,6 +5,6 @@
     { "src": "src/analysis-plugins/**/*", "dest": "analysis-plugins" },
     { "src": "src/analysis-wrappers/**/*", "dest": "analysis-wrappers" },
     { "src": "src/params/**/*", "dest": "params" },
-    { "src": "node_modules/@onekiloparsec/js9-plugin-simbad/dist/plugin.js", "dest": "plugins/external", "rename": "simbad.js" }
+    { "src": "node_modules/@4pi-tech/js9-plugin-simbad/dist/plugin.js", "dest": "plugins/external", "rename": "simbad.js" }
   ]
 }

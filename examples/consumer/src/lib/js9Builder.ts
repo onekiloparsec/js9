@@ -1,4 +1,4 @@
-import type { JS9Namespace } from "@onekiloparsec/js9";
+import type { JS9Namespace } from "@4pi-tech/js9";
 import type { JS9Source } from "./types";
 
 export interface JS9DisplaySettings {

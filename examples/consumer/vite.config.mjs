@@ -9,7 +9,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const runtimeSrc = resolve(
   __dirname,
-  "node_modules/@onekiloparsec/js9/dist/library/runtime"
+  "node_modules/@4pi-tech/js9/dist/library/runtime"
 );
 
 // vite-plugin-static-copy v4 only fires at build time; during `vite dev`

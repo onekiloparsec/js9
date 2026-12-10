@@ -3,7 +3,7 @@
     <header>
       <h1>JS9 consumer demo</h1>
       <p class="muted">
-        Showcasing <code>@onekiloparsec/js9</code> with a fit-to-parent viewer,
+        Showcasing <code>@4pi-tech/js9</code> with a fit-to-parent viewer,
         a controls toolbar, and a cursor pixel-3D probe.
       </p>
     </header>

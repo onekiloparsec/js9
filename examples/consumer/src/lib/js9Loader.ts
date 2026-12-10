@@ -1,8 +1,8 @@
-import { loadJS9Runtime, getJS9 } from "@onekiloparsec/js9";
+import { loadJS9Runtime, getJS9 } from "@4pi-tech/js9";
 import type {
   JS9Namespace,
   LoadJS9RuntimeOptions
-} from "@onekiloparsec/js9";
+} from "@4pi-tech/js9";
 
 const DEFAULT_OPTIONS: LoadJS9RuntimeOptions = {
   baseUrl: "/",
@@ -28,4 +28,4 @@ export function getLoadedJS9 (): JS9Namespace | null {
   return getJS9();
 }
 
-export type { JS9Namespace } from "@onekiloparsec/js9";
+export type { JS9Namespace } from "@4pi-tech/js9";

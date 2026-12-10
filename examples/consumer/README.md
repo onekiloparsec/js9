@@ -1,7 +1,7 @@
 # JS9 consumer demo
 
-A standalone Vue consumer of `@onekiloparsec/js9` — installs the published
-package from GitHub Packages and exercises the full integration shape we
+A standalone Vue consumer of `@4pi-tech/js9` — installs the published
+package from npmjs.com and exercises the full integration shape we
 recommend for downstream apps (e.g. `arcsecond-front`).
 
 This directory is **not part of the published package**. It exists to verify
@@ -16,13 +16,9 @@ the published artifact and to give consumers a copy-pasteable starting point.
 
 ```sh
 cd examples/consumer
-npm install         # resolves @onekiloparsec/js9 from npm.pkg.github.com
+npm install         # resolves @4pi-tech/js9 from npmjs.com
 npm run dev         # http://localhost:5180
 ```
-
-Auth: a GitHub PAT with `read:packages` must be available. The local `.npmrc`
-points the `@onekiloparsec` scope at GitHub Packages; the token itself is
-expected to live in your global `~/.npmrc`.
 
 ## What it shows
 

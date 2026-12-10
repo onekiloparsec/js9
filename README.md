@@ -1,7 +1,7 @@
 JS9 (reborn): astronomical image display in the browser
 =======================================================
 
-`@onekiloparsec/js9` is a modernised fork of [JS9](https://github.com/ericmandel/js9),
+`@4pi-tech/js9` is a modernised fork of [JS9](https://github.com/ericmandel/js9),
 the astronomical image display by Eric Mandel and Alexey Vikhlinin (see
 [Credits](#credits)). Upstream JS9 was archived in December 2024 at v3.9; this
 fork continues it as a library for web applications:
@@ -48,15 +48,9 @@ What does it do?
 Using it in an application
 --------------------------
 
-The package is published to GitHub Packages. Point the `@onekiloparsec`
-scope at it in the project's `.npmrc`:
+The package is published on npmjs.com:
 
-    @onekiloparsec:registry=https://npm.pkg.github.com
-
-(installing needs a GitHub token with `read:packages`, kept in your own
-`~/.npmrc`), then:
-
-    npm install @onekiloparsec/js9
+    npm install @4pi-tech/js9
 
 The library is a small loader; the viewer itself is a runtime bundle
 (`runtime.js`, `worker.js`, `fixi.js`, `fixi_core.wasm`, `prefs.js`, CSS,
@@ -65,7 +59,7 @@ with your application, for instance with `vite-plugin-static-copy`, and load
 it once:
 
 ```ts
-import { loadJS9Runtime } from '@onekiloparsec/js9'
+import { loadJS9Runtime } from '@4pi-tech/js9'
 
 // Fetches <baseUrl>/<runtimePath>/runtime.js and its siblings, installs window.JS9.
 const JS9 = await loadJS9Runtime({ baseUrl: '/', runtimePath: 'js9/runtime' })
@@ -141,7 +135,7 @@ describe how the original code base is being moved over.
 | Path                 | Source of the `JS9` runtime                  | What it checks                                       |
 | -------------------- | -------------------------------------------- | ---------------------------------------------------- |
 | `demo-vue/`          | The source tree (manifests and `generated/`) | Your edits, live                                     |
-| `examples/consumer/` | The published `@onekiloparsec/js9`           | The package installs and works for an application   |
+| `examples/consumer/` | The published `@4pi-tech/js9`           | The package installs and works for an application   |
 
     npm run dev:demo                                        # demo-vue
     cd examples/consumer && npm install && npm run dev      # consumer, from the registry
@@ -155,7 +149,7 @@ Releases
 
 Versions 4.x are this fork's; each release commit says what changed
 (`git log`), and versions are tagged. Applications follow them through
-`@onekiloparsec/js9` and `@4pi-tech/fixi-js`.
+`@4pi-tech/js9` and `@4pi-tech/fixi-js`.
 
 License
 -------
